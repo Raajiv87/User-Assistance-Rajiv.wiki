@@ -1,8 +1,11 @@
 Table Of Content
 1. [Revision History](#Revision-History)
 2. [Version Control Information](#Version-Control-Information)
-3. [Chapter 1- Getting Started ](Chapter-1-Getting-Started)
-
+3. [Chapter 1- Getting Started](#Chapter-1-Getting-Started)
+4. [Introduction](#Introduction)
+5. [Users Specification](#Users-Specification)
+6. [System Requirements](#System-Requirements)
+7. [Getting Started Procedure](#Getting-Started-Procedure)
 
 # Copyrights Information  
 All rights reserved. No part of this may be reproduced, disturbed, stored in a retrieval system, or transferred into any language, in any form or by any means, electronic, mechanical, magnetic, optical, photocopying, manual or otherwise, without the prior written permission of (Company name).   
