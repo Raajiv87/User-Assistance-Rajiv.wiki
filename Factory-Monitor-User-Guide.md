@@ -5,5 +5,11 @@ All rights reserved. No part of this may be reproduced, disturbed, stored in a r
 # Revision History  
 |Version|Published Date|Description|
 -|-|- 
-|0.1.0|11.27.2021|Published the first version| 
+|0.1.0|11.27.2021|Published the first version|
+ 
+# Version Control Information 
+|Name of the document|Version|Author|Date|
+-|-|-|-
+|Factory Monitor User Guide|0.1.0|RAJIV CHOWDHARY|11.27.2021|
+
  	 	 
