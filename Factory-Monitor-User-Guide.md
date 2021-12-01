@@ -1,7 +1,7 @@
 Table Of Contents
 1. [Revision History](#Revision-History)
 2. [Version Control Information](#Version-Control-Information)
-3. [Chapter 1- Getting Started](#Chapter-1-Getting-Started)
+3. [Chapter 1- Getting Started](#Chapter-1--Getting-Started)
 4. [Introduction](#Introduction)
 5. [Users Specification](#Users-Specification)
 6. [System Requirements](#System-Requirements)
