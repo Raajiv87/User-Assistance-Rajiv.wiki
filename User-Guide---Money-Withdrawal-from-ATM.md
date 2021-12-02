@@ -12,6 +12,11 @@ The information in this book is meant to supplement, not replace, proper writing
 -|-|-|-|-|- 
 |1|How to withdraw money from an Automatic Teller Machine (ATM)|Rajiv Chowdhary|12/02/2021|V1.0||
 
+# Table Of Contents
+1. [Purpose of the User Guide](#Purpose-of-the-User-Guide:)
+2. [Introduction:](#Introduction:)
+
+
 # Purpose of the User Guide: 
 The purpose of this user guide “How to withdraw cash from an ATM” is to explain the procedure of how to withdraw cash from an Automatic Teller Machine (ATM), in a step-by-step manner. 
 # Introduction:  
