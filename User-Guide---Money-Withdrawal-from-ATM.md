@@ -17,7 +17,7 @@ The information in this book is meant to supplement, not replace, proper writing
 2. [Introduction](#Introduction:)
 3. [Different parts of an ATM machine](#Different-parts-of-an-ATM-machine:)
 4. [Prerequisites](#Prerequisites:)
-5. [Steps to withdraw the money from an ATM:](#Steps-to-withdraw-the-money-from-an-ATM:)
+5. [Steps to withdraw the money from an ATM](#Steps-to-withdraw-the-money-from-an-ATM:)
 
 
 # Purpose of the User Guide: 
