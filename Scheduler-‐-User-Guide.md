@@ -5,7 +5,7 @@ Table Of Contents
 4. [Overview of the User Program](Overview of the User Program)
 5. [About Scheduler](## About Scheduler) 
 6. [Chapter 2- Getting Started](Chapter 2- Getting Started)
-7. [Logging In](##Logging In)
+7. [Logging In](Logging In)
 
 # Copyrights Information  
 All rights reserved. No part of this may be reproduced, disturbed, stored in a retrieval system, or transferred into any language, in any form or by any means, electronic, mechanical, magnetic, optical, photocopying, manual or otherwise, without the prior written permission of (Company name).   
