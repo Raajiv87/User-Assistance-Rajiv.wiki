@@ -1,11 +1,13 @@
-Table Of Contents
+Table of Contents
 1. [Revision History](Revision-History)
 2. [Version Control Information](Version-Control-Information)
 3. [Chapter 1- Introduction](Introduction)
+4. [Overview of the User Program](Version-Control-Information)
 4. [Overview of the User Program](Overview of the User Program)
-5. [About Scheduler](## About Scheduler) 
+5. [About Scheduler](About Scheduler)
 6. [Chapter 2- Getting Started](Chapter 2- Getting Started)
 7. [Logging In](Logging In)
+
 
 # Copyrights Information  
 All rights reserved. No part of this may be reproduced, disturbed, stored in a retrieval system, or transferred into any language, in any form or by any means, electronic, mechanical, magnetic, optical, photocopying, manual or otherwise, without the prior written permission of (Company name).   
@@ -29,7 +31,7 @@ The Scheduler consists of two components:
 Both components store information in and read information from a database.
 The Scheduler requires a current Reconciliation database. 
  
-## Overview of the User Program   
+# Overview of the User Program   
 The user defines “tasks” which start applications under one of the following conditions:
 * In response to a manual command
 * Automatically at a regular time
@@ -43,7 +45,7 @@ To find out which release of Scheduler you are currently running:
 A screen will then appear giving details of the version of Scheduler you are currently using. You may need these details if you have to contact your Reconciliation Administrator or the Reconciliation support desk.
 
 # Chapter 2- Getting Started
-## Logging In  
+  
 
 
 
