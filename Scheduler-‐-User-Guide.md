@@ -19,7 +19,7 @@ All rights reserved. No part of this may be reproduced, disturbed, stored in a r
 # Version Control Information 
 |Name of the document|Version|Author|Date|
 -|-|-|-
-|Scheduler - User Guide|0.1.2|RAJIV CHOWDHARY|11.27.2022|
+|Scheduler - User Guide|0.1.0|RAJIV CHOWDHARY|11.27.2022|
 # Chapter 1- Introduction 
 The Accurate Scheduler is an easy-to-use application which controls the automated running of other programs on one or more computer servers. 
 While it is primarily designed for use with other Accurate programs, it can be used to schedule any program.
@@ -42,8 +42,8 @@ To find out which release of Scheduler you are currently running:
 * Help About Scheduler... from the menu
 A screen will then appear giving details of the version of Scheduler you are currently using. You may need these details if you have to contact your Reconciliation Administrator or the Reconciliation support desk.
 
-#Getting Started
-##Logging In  
+# Getting Started
+## Logging In  
 
 
 
