@@ -14,7 +14,7 @@ All rights reserved. No part of this may be reproduced, disturbed, stored in a r
 # Revision History  
 |Version|Published Date|Description|
 -|-|- 
-|0.1.0|11.27.2021|Published the first version|
+|0.1.0|11.27.2022|Published the first version|
  
 # Version Control Information 
 |Name of the document|Version|Author|Date|
@@ -22,22 +22,29 @@ All rights reserved. No part of this may be reproduced, disturbed, stored in a r
 |Factory Monitor User Guide|0.1.0|RAJIV CHOWDHARY|11.27.2021|
 # Chapter 1- Getting Started 
 ## Introduction 
-Factory Monitor is a software package used by many kinds of companies. It helps users to create systems for monitoring all kinds of conditions in plants and factories. 
-## Users Specification  
-Users for this software are the **Project Engineers** and **System Integrators**. 
-## System Requirements  
-This product works with below mentioned operating systems. 
-* Windows 7 Professional 
-* Windows XP/2003 or later, Windows Server 2008 (32 bit or 64 bit)
-* Windows 10 
+The Accurate Scheduler is an easy-to-use application which controls the automated running of other programs on one or more computer servers. 
+While it is primarily designed for use with other Accurate programs, it can be used to schedule any program.
+The Scheduler consists of two components:
+•	The server: used to start and stop programs and monitor their progress.
+•	The client: this is the User Program and is used to define which programs should be run and when they should be run.
+Both components store information in and read information from a database.
+The Scheduler requires a current Reconciliation database. 
  
-You can use this software on any machine that has: 
-* Minimum of 100 MB hard drive space 
-* 100 GB RAM or greater 
-* Running Intel 3.0 GHz or more
-  
-You must also have Word and Excel because they are the systems used for the generation of output such as reports and parts lists from Factory Monitor. 
-## Getting Started Procedure  
+## Overview of the User Program   
+The user defines “tasks” which start applications under one of the following conditions:
+•	In response to a manual command
+•	Automatically at a regular time
+•	Automatically upon completion of another task
+•	Automatically upon the occurrence of a condition defined by a script
+There are two main screens which display different information. The Schedulable Tasks screen lists the tasks that have been defined. The Started Tasks screen lists all tasks that have been started previously. 
+## About Scheduler  
+To find out which release of Scheduler you are currently running:
+•	Click the About toolbar button, or 
+•	Help About Scheduler... from the menu
+A screen will then appear giving details of the version of Scheduler you are currently using. You may need these details if you have to contact your Reconciliation Administrator or the Reconciliation support desk.
+
+## Getting Started
+### Logging In  
 Follow the below procedure to get started with the system: 
 1. Install the **software** that’s on the CD. 
 1. Then open the **software**, and do the configuration of the system settings 
