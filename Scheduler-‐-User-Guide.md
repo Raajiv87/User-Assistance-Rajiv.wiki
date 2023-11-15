@@ -42,7 +42,7 @@ To find out which release of Scheduler you are currently running:
 * Help About Scheduler... from the menu
 A screen will then appear giving details of the version of Scheduler you are currently using. You may need these details if you have to contact your Reconciliation Administrator or the Reconciliation support desk.
 
-# Getting Started
+# Chapter 2- Getting Started
 ## Logging In  
 
 
