@@ -2,7 +2,7 @@ Table Of Contents
 1. [Revision History](#Revision-History)
 2. [Version Control Information](#Version-Control-Information)
 3. [Chapter 1- Introduction](# Chapter 1- Introduction)
-[Revision History](#Revision-History)
+[Chapter 1- Introduction](#Chapter 1- Introduction)
 4. [Overview of the User Program](## Overview of the User Program)
 5. [About Scheduler](## About Scheduler) 
 6. [Getting Started](#Getting Started)
