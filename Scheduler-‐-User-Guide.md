@@ -1,11 +1,10 @@
 Table Of Contents
-1. [Revision History](#Revision-History)
-2. [Version Control Information](#Version-Control-Information)
-3. [Chapter 1- Introduction](# Chapter 1- Introduction)
-1. [Chapter 1- Introduction](Chapter 1- Introduction)
-4. [Overview of the User Program](## Overview of the User Program)
+1. [Revision History](Revision-History)
+2. [Version Control Information](Version-Control-Information)
+3. [Chapter 1- Introduction](Introduction)
+4. [Overview of the User Program](Overview of the User Program)
 5. [About Scheduler](## About Scheduler) 
-6. [Getting Started](#Getting Started)
+6. [Chapter 2- Getting Started](Chapter 2- Getting Started)
 7. [Logging In](##Logging In)
 
 # Copyrights Information  
