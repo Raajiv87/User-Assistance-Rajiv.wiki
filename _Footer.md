@@ -1,1 +1,1 @@
-Sample
+The images are intentionally kept in low resolution.
