@@ -63,7 +63,7 @@ To update or edit an existing client, follow these steps:
 1. Click on **Edit Client**. 
 1. Change the required details and click on Update. A confirmation pop-up window is displayed.
 1. Click on **Continue** to save the changes.
-* * **Note**: As soon as the client secret or access token expiry or refresh token expiry is updated, the existing access token(s) is invalidated.
+**Note**: As soon as the client secret or access token expiry or refresh token expiry is updated, the existing access token(s) is invalidated.
 1. On the **Client Detail** page, the user can also delete generated tokens by selecting a checkbox or multiple checkboxes simultaneously.
 ## Deleting Tokens
 On the **Client Detail** page, the user can see the following fields:
@@ -96,6 +96,7 @@ To delete one or more existing clients, follow these steps:
 1. Click on **Delete Oauth Client** option. A confirmation pop-up window is displayed.
 1. Click on **Continue** to delete the client. All information related to the client is deleted.
 **Note**: As soon as user delete the existing client, the existing access token(s) will be invalidated. 
+
 # Customizing an OAuth Configurations Page View
 User have multiple options to customize OAuth Configurations page view.
 
