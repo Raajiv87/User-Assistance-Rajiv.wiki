@@ -53,7 +53,8 @@ On the OAuth Client Details page, an Admin user can edit the following fields fo
 * Client secret 
 * Access token expiry
 * Refresh token expiry
-![Edit_Client_2](https://github.com/Raajiv87/User-Assistance-Rajiv/assets/94901986/89baf2d1-b62c-49e3-98a4-f93755cbffb0)
+
+![Edit_Client_2](https://github.com/Raajiv87/User-Assistance-Rajiv/assets/94901986/c1bfe0c1-be1d-4070-b4ac-37e3ddd0e989)
 
 To update or edit an existing client, follow these steps: 
 
@@ -62,7 +63,7 @@ To update or edit an existing client, follow these steps:
 1. Click on **Edit Client**. 
 1. Change the required details and click on Update. A confirmation pop-up window is displayed.
 1. Click on **Continue** to save the changes.
-**Note**: As soon as the client secret or access token expiry or refresh token expiry is updated, the existing access token(s) is invalidated. 
+* * **Note**: As soon as the client secret or access token expiry or refresh token expiry is updated, the existing access token(s) is invalidated.
 1. On the **Client Detail** page, the user can also delete generated tokens by selecting a checkbox or multiple checkboxes simultaneously.
 ## Deleting Tokens
 On the **Client Detail** page, the user can see the following fields:
@@ -120,7 +121,8 @@ The following filters are available for users to view the history log as require
 * Text: to filter by the description of the action done
 ## OAuth Client Detail Page
 The history log can be viewed by clicking the History option on the header from the three dots icon. This opens a pop-up window that captures only about access and refresh tokens.
-![Client_level_history](https://github.com/Raajiv87/User-Assistance-Rajiv/assets/94901986/ee15ad1a-6c81-478e-a858-79f65598c628)
+
+![Client_level_history](https://github.com/Raajiv87/User-Assistance-Rajiv/assets/94901986/2bb69a1a-d0de-4895-9b56-914d9035a7ee)
 
 The following filters are available for users to view the history log as required:
 
