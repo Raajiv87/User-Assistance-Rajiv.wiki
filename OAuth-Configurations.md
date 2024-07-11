@@ -119,7 +119,7 @@ The following filters are available for users to view the history log as require
 
 * When: To filter by the time when the change was made
 * Who: To filter by the user that made the change
-* Text: to filter by the description of the action done
+* Text: To filter by the description of the action done
 ## OAuth Client Detail Page
 The history log can be viewed by clicking the History option on the header from the three dots icon. This opens a pop-up window that captures only about access and refresh tokens.
 
