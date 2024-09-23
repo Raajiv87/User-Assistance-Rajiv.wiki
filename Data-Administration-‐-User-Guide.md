@@ -18,10 +18,19 @@ for use only by those who are knowledgeable about how and what data should be up
 database-level validations are supported. To effectively and safely use Data Administration, it is mandatory that users
 complete the certification program.
 
-User Flow
+# User Flow
 
-User Capabilities to use Data Administration
+![DCR_USER_FLOW2](https://github.com/user-attachments/assets/7b17527f-6303-4849-a9d0-58ddccc44c56)
+
+# User Capabilities to use Data Administration
+
 The following matrix provides the available user capabilities and their recommended assignments.
+Capability Name | Capability Description | User Types
+-- | -- | --
+ApproveDCR | Users with this capability can approve or reject DCRs in Submitted status. **Note**: A user with an ApproveDCR capability, but without the CreateDCR capability, cannot modify a DCR in the submitted status. | Mfr
+CreateDCR | Users with this capability can create new Data Change Requests (DCRs) and modify the existing ones that are available in Draft status. | Mfr
+SetupDA| Users with this capability can access and configure Data Administration setup page. | Mfr
+ViewDCR | Users with this capability can view both the DCR Summary page and the DCR Detail page, but they cannot create or approve the DCRs. | Mfr
 
 
 
