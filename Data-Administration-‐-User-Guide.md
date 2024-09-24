@@ -161,19 +161,187 @@ Some guidelines while using saved filters in Data Administration.
 * Saved filters are specific to each DCR throughout its lifecycle and even after publishing
 * Deleting a saved filter will remove only the associated table
 
+## Submitting DCR for Approval
+Users with CreateDCR capability can submit a DCR in draft status for approval. Additionally, they can update various fields before submitting a DCR for approval. For more information on updating or editing DCR, refer to [Editing/Updating a DCR](https://helpcenter.modeln.com/High_Tech/Revenue_Cloud_HT/Technical_Reference/Administration_and_Deployment%3A_RC_SE/System_Administration/System_Administration_Pages/Data_Administration_-_User_Guide#Editing.2FUpdating_a_Data_Change_Request_General_Details).
+Note: Once the DCR reaches Submitted status, it can no longer be edited by CreateDCR capability users.
+
+
+To submit DCR for approval, follow these steps:
+
+1. Navigate to the DCR Summary page.
+
+1. Click and open any existing DCR that is in draft status or continue to the next step in the newly created DCR.
+
+1. As explained in the [Select & Update Tab](https://helpcenter.modeln.com/High_Tech/Revenue_Cloud_HT/Technical_Reference/Administration_and_Deployment%3A_RC_SE/System_Administration/System_Administration_Pages/Data_Administration_-_User_Guide#Select_.26_Update_Tab) section, make necessary updates in Select & Update tab, finalize all the updates by going to Review Updates tab. DCR details entered during creation, can also be updated by clicking on Edit button. For more information on updating or editing DCR, refer to [Editing/Updating a DCR](https://helpcenter.modeln.com/High_Tech/Revenue_Cloud_HT/Technical_Reference/Administration_and_Deployment%3A_RC_SE/System_Administration/System_Administration_Pages/Data_Administration_-_User_Guide#Editing.2FUpdating_a_Data_Change_Request_General_Details).
+
+1. Once you are done with making all the updates, click on Submit for Approval button.
+
+After the DCR is submitted for approval, the following steps occur automatically:
+
+1. DCR status gets updated from Draft to Submitted.
+
+1. An email notification and an alert on application are sent to the ApproveDCR capability user prompting them to take action.
+
+1. Once the DCR reaches Submitted status, it can no longer be edited by CreateDCR or ApproveDCR capability users.
+
+1. The Edit button changes to View. This prevents any further changes from being made to the DCR Detail page by Requester user.
+
+## Approving or Rejecting DCR
+Users with ApproverDCR capability can take action on a submitted DCR either by approving using Approve button or rejecting with the Reject button.
+
+_DCR Approve Reject.png
+
+There are two ways to approve or reject a submitted DCR:
+
+From Notification/Alert
+From DCR Summary page
+To approve or reject a DCR, follow these steps:
+
+Once a DCR is submitted for approval, an ApproveDCR capability user receives an email notification and an alert.
+
+Click on Alert icon on the Home page of the application or email inbox.
+
+Click on ‘Click here for more info’ hyperlink, to directly navigate you to the respective DCR Detail page
+or, navigate to the DCR Summary page and then click and open the required DCR that is in Submitted status.
+
+All the updates submitted by the CreateDCR capability user are summarized under Review updates tab.
+
+If all the updates are satisfactory, the submitted DCR can be approved by clicking on Approve button. A confirmation pop-up message is displayed to acknowledge the changes before being approved.
+
+Select the acknowledgment checkbox and click Yes. This ensures that all the updates submitted in that DCR are approved.
+
+If any updates are unsatisfactory, the submitted DCR can be rejected by clicking on Reject button. This ensures that all updates submitted in that DCR are rejected.
+
+Note: You can approve or reject the entire DCR. You cannot approve or reject an individual updates submitted within a DCR.
+
+If you think certain updates are incorrect or missing, and you have both CreateDCR and ApproveDCR capabilities, you can go to the Select & update tab to make the necessary changes. These updates will then appear in the Review updates tab. In this case, you do not need to resubmit the DCR for approval; you can directly approve or reject the updated DCR.
+
+_DCR_Alert.png
+
+After the DCR is approved or rejected, the following steps occur automatically:
+
+DCR status gets updated from Submitted to either Approved or Rejected based on the DCR is approved or rejected.
+
+An email notification and an alert on application are sent to the CreateDCR capability user.
+
+Once the DCR reaches Approved status, it can no longer be edited by CreateDCR capability users.
+
+The Edit button changes to View. This prevents any further changes from being made to the DCR Detail page by Approver user.
+
+Ed## iting/Updating a Data Change Request General Details
+The general details of a DCR entered during its creation can be updated or edited by using the Edit button on the DCR Detail page.
+
+To update or edit an existing DCR, follow these steps: 
+
+1. Navigate to the DCR Summary page.
+
+1. On the DCR Summary page, select the DCR Name of the existing DCR.
+
+1. Click on Edit. 
+
+1. Change the required details and click on Save.
+
+# Publishing the Approved DCRs to Database
+Out of the Box (OOB), a job is scheduled to run every 24 hours, which automatically commits all the updates in an approved DCR to the database as per the effective date mentioned in the DCR. This job publishes all the DCRs to the database which are approved and whose effective date is today or today+1 or in the past.
+Note: There is no need to configure or set up this job, as it is automatically created by the system and scheduled to run daily at 11:30 PM (as per customer default time zone).
+
+In addition to the OOB job, if a user wants to immediately commit DCR updates to the database without waiting for the job that runs daily at 11:30 PM (as per customer default time zone), user can follow the below mentioned steps: 
+
+1. Navigate to System Administration > Scheduled Event Summary and create a Schedule Job of type Run Backend Task and task as Publish Approved DCRs. For more information on creating and scheduling the job, refer to [Creating a Job Definition](https://helpcenter.modeln.com/High_Tech/Revenue_Cloud_HT/Technical_Reference/Administration_and_Deployment%3A_RC_SE/System_Administration/System_Administration_Pages/00020Scheduled_Event_Summary#Creating_a_Job_Definition) and [Creating a Job Schedule](https://helpcenter.modeln.com/High_Tech/Revenue_Cloud_HT/Technical_Reference/Administration_and_Deployment%3A_RC_SE/System_Administration/System_Administration_Pages/00020Scheduled_Event_Summary#Creating_a_Job_Schedule).
+
+1. In the ListOfDcrIds field, enter the DCR IDs you want to publish, separated by commas. You can enter as many DCR IDs as needed. If this field is left blank, the job will publish all approved DCRs with effective dates in the past, today, or today+1.
+1. Note: if DCR IDs are entered manually, as long as they are approved, they will be approved irrespective of their effective dates.
+
+1. Run the job to publish the required DCRs to the database immediately.
+
+1. If the job successfully publishes a DCR, its status changes from Approved to Published. If the job fails to publish a DCR, its status changes from Approved to Publish Failed.
+**Note**: If a DCR is failed, job doesn’t stop but continues to publish remaining DCRs provided in the job.
+
+After the DCR is published, the following steps occur automatically:
+
+1. DCR status gets updated from Approved to Published.
+
+1. The database stores the newly published changes.
+
+1. The Modified Date column is updated to display the system date when the job is executed.
+
+1. The Modified By column is updated in the format:<DCR ID> - <DCR name>.
+
+1. History log records the published changes.
+
+1. An email notification and an alert on application are sent to the CreateDCR capability user.
+
+1. Once the DCR reaches Published status, it can no longer be edited by any capability users.
+
+1. The Edit button changes to View. This prevents any further changes from being made to the DCR Detail page by any user.
+
+If the job contains multiple DCRs with mix of approved and non-approved statuses, the system will publish the approved DCRs without interruption and skip those with other statuses. The history log will record the reason for skipping the DCR as <DCR ID (Seperated by commas)>-DCR is not approved.
+
+If the job contains multiple DCR but the entered id does not exist, then it skips that DCR. The history log will record the reason for skipping the DCR as <DCR ID (Seperated by commas)>-DCR doesn’t exist.
+
+If the job has DCR that has already been published or Publish failed, the job will fail to publish that DCR. The history log will record the reason for failure of that DCR as DCR already published/Already Publish Failed.
+
+If the job contains DCR IDs that are all approved, they can be published regardless of their effective dates.
+
+
+Hist# ory Log for Data Change Request
+Related to Data Administration, history is logged at two places in RC application: 
+
+* Data Change Request level
+* Business Object (BO) level
+## History Log at Data Administration Level
+The history log for the Data Change Request page captures all updates that are made to the DCR from creation till it is published. History log is logged whenever an action is performed by the user in the DCR with details like who performed the action, when was the action performed, what is the action and what is the update.
+
+1. Navigate System Administrator > Data Administration.
+1. Click on specific DCR you want to see the history details for.
+1. Click on History. This opens a history log window that captures all the updates or changes happened in a DCR. 
+
+
+The following changes are captured in the history log for:
+
+* DCR Creation: <DCR ID> is Created
+* DCR info page updation:
+* > DCR name updated from ‘<old value>’ to ‘<new value>’
+* > Description updated from ‘<old value>’ to ‘<new value>’
+* > Change Type updated from ‘<old value>’ to ‘<new value>’
+* > Effective Date updated from ‘<old value>’ to ‘<new value>’
+* Changes to tables columns: Updated from ‘<x>’ to '<y>’ or ‘<_>’ to '<y>’
+* Changes Submitted: <DCR ID> status is changed from ‘Draft’ to ‘Submitted’
+* Changes Approved/rejected: <DCR ID> status is changed from ‘Submitted’ to ‘Approved/Rejected'
+* Changes Published/publish failed: <DCR ID> status is changed from ‘Approved’ to ‘Published/DCR publish failed'
+The following is a sample of the history log: 
 
 
 
+The following filters are available for users to view the history log as required:
 
+* When: To filter by the time when the change was made
+* Who: To filter by the user that made the change
+* Table Name: To filter by the name of the table
+* Transaction OID: To filter by the Transaction OID
+* Column Name: To filter by the column name
+* Description: To filter by the description of the action done
+## History Log at BO Level
+History is logged at BO level screens, only when the DCRs are published successfully. If changes or updates occur in a BO related to a table, the history will also be recorded in the respective screens of that BO. For example, if updates happen in the Quote table, the quote screen’s history log will include changes made through Data Administration. History log at BO level will log the details like who performed the action, when was the action performed and what is the update.
+Note: Currently, history is only logged for BOs that already have history logging enabled in the application.
 
+1. Navigate to the respective BO application screen.
 
+1. Click on specific transaction you want to see the history details for.
 
+1. Click on History Log. This opens a history log window that captures all the updates or changes happened at a BO level. 
 
+The following updates are captured in the history log for:
 
+* DCRxxx - <DCR name>
+* Table: <Table name> Column: <column name> changed from ‘<x>’ to '<y>
 
+# Data Change Request Notifications
+During the lifecycle of a DCR, several email notifications and alerts are sent to relevant users, starting from its creation to publication. As the DCR moves from one status to another, different users are notified about status changes and prompt them to take necessary actions on the DCR. Below is a list of notifications and alerts sent:
 
+**NOTE**: Email notifications and alerts will be automatically (OOB) sent to users without the need for any configuration setup.
 
-
+To view the alerts or notifications, click Alert icon on the Home page of the application or email inbox. When the user clicks on the hyperlink, they will be taken directly to the respective DCR Detail page.
 
 
 
