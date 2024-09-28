@@ -112,7 +112,7 @@ To create a new DCR, follow these steps:
 1. Type the DCR Name and Description (Optional).
 1. Select the **Change Type** and **Effective Date**.
 1. Select the acknowledgment checkbox.
-1. Click on **Save **to save the new DCR. The newly created DCR will appear in draft status on the Change Request Detail page.
+1. Click on **Save** to save the new DCR. The newly created DCR will appear in draft status on the Change Request Detail page.
 
 # Data Change Requests Detail Page
 Once a DCR is created, users with CreateDCR capability can start making the updates on the DCR Detail page.
@@ -219,11 +219,10 @@ To submit DCR for approval, follow these steps:
 
 1. Navigate to the DCR Summary page.
 1. Click and open any existing DCR that is in draft status or continue to the next step in the newly created DCR.
-1. As explained in the [Select & Update(https://github.com/Raajiv87/User-Assistance-Rajiv/wiki/Data-Administration-%E2%80%90-User-Guide/_edit#select--update-tab)] section, make necessary updates in Select & Update tab, finalize all the updates by going to Review Updates tab. DCR details entered during creation, can also be updated by clicking on Edit button. For more information on updating or editing DCR, refer to [Editing/Updating a DCR](https://github.com/Raajiv87/User-Assistance-Rajiv/wiki/Data-Administration-%E2%80%90-User-Guide/_edit#editingupdating-a-data-change-request-general-details).
-1. Once you are done with making all the updates, click on **Submit for Approval **button.
+1. As explained in the Select & Update section, make necessary updates in Select & Update tab, finalize all the updates by going to Review Updates tab. DCR details entered during creation, can also be updated by clicking on Edit button. For more information on updating or editing DCR, refer to [Editing/Updating a DCR](https://github.com/Raajiv87/User-Assistance-Rajiv/wiki/Data-Administration-%E2%80%90-User-Guide/_edit#editingupdating-a-data-change-request-general-details).
+1. Once you are done with making all the updates, click on **Submit for Approval** button.
 
 After the DCR is submitted for approval, the following steps occur automatically:
-
 1. DCR status gets updated from Draft to Submitted.
 1. An email notification and an alert on application are sent to the ApproveDCR capability user prompting them to take action.
 1. Once the DCR reaches Submitted status, it can no longer be edited by CreateDCR or ApproveDCR capability users.
@@ -305,7 +304,7 @@ During the lifecycle of a DCR, several email notifications and alerts are sent t
 
 **NOTE**: Email notifications and alerts will be automatically (OOB) sent to users without the need for any configuration setup.
 
-To view the alerts or notifications, click **Alert **icon on the Home page of the application or email inbox. When the user clicks on the hyperlink, they will be taken directly to the respective DCR Detail page.
+To view the alerts or notifications, click **Alert** icon on the Home page of the application or email inbox. When the user clicks on the hyperlink, they will be taken directly to the respective DCR Detail page.
 
 # History Log for Data Change Request
 Related to Data Administration, history is logged at two places in RC application: 
