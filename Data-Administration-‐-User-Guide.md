@@ -38,9 +38,9 @@ This extends to any kind of capability assignment, roles through UI or through p
 
 Capabilities can also be assigned to a user or a role using either Prolinks or Prolink XML. During the import process, set of access controls similar to those on UI screens exist ensuring that only sysadmincloud user can be assigned with DA capabilities. If the sysadmincloud capability is not assigned, the user will encounter the following error messages:
 
-For USER_ROLE, the error message is '<name of the capability>' capability can be assigned to <sysadmincloud> user only
-For USER_CAP_MAPPING, the error message is '<name of the capability imported>' capability can be assigned to <sysadmincloud> user only
-For Pro_User_XML_import the error message is'<name of the capability imported>' capability can be assigned to <sysadmincloud> user only
+For USER_ROLE, the error message is '`<name of the capability>`' capability can be assigned to `<sysadmincloud>` user only
+For USER_CAP_MAPPING, the error message is '`<name of the capability imported>`' capability can be assigned to `<sysadmincloud>` user only
+For Pro_User_XML_import the error message is'`<name of the capability imported>`' capability can be assigned to `<sysadmincloud>` user only
 **Note**: When you see any of the above error messages, evaluate whether the sysadmincloud capability can be assigned.
 
 # Data Administration Setup Page
@@ -60,7 +60,7 @@ Field Name | Field Description
 -- | -- 
 DB Table Name | Name of MN database table (Tables and Custom tables (Defined in CustomPOs property)).
 Status | Indicates whether the DB table is available in Data Administration screens or not.
- Refresh Icon | When the refresh icon is clicked, it retrieves the latest list of newly added tables from the database. After retrieving the tables, a message is displayed on the setup page. If any net new tables are added, the message would be: ‘Loaded <#new tables> new table(s) successfully’ or if no new tables are added, the message would be ‘No new tables available to be loaded’
+ Refresh Icon | When the refresh icon is clicked, it retrieves the latest list of newly added tables from the database. After retrieving the tables, a message is displayed on the setup page. If any net new tables are added, the message would be: ‘Loaded `<#new tables>` new table(s) successfully’ or if no new tables are added, the message would be ‘No new tables available to be loaded’
 
 All newly loaded tables will have their status set to "Unavailable" by default.
 
@@ -284,13 +284,13 @@ After the DCR is published, the following steps occur automatically:
 1. DCR status gets updated from Approved to Published.
 1. The database stores the newly published changes.
 1. The Modified Date column is updated to display the system date when the job is executed.
-1. The Modified By column is updated in the format:<DCR ID> - <DCR name>.
+1. The Modified By column is updated in the format:`<DCR ID> - <DCR name>`.
 1. History log records the published changes.
 1. An email notification and an alert on application are sent to the CreateDCR capability user.
 1. Once the DCR reaches Published status, it can no longer be edited by any capability users.
 1. The Edit button changes to View. This prevents any further changes from being made to the DCR Detail page by any user.
 
-If the job contains multiple DCRs with mix of approved and non-approved statuses, the system will publish the approved DCRs without interruption and skip those with other statuses. The history log will record the reason for skipping the DCR as <DCR ID (Seperated by commas)>-DCR is not approved.
+If the job contains multiple DCRs with mix of approved and non-approved statuses, the system will publish the approved DCRs without interruption and skip those with other statuses. The history log will record the reason for skipping the DCR as `<DCR ID (Seperated by commas)>`-DCR is not approved.
 
 If the job contains multiple DCR but the entered id does not exist, then it skips that DCR. The history log will record the reason for skipping the DCR as `<DCR ID (Seperated by commas)>`-DCR doesn’t exist.
 
@@ -319,7 +319,7 @@ The history log for the Data Change Request page captures all updates that are m
 1. Click on History. This opens a history log window that captures all the updates or changes happened in a DCR. 
 
 The following changes are captured in the history log for:
-* DCR Creation: <DCR ID> is Created
+* DCR Creation: `<DCR ID>` is Created
 * DCR name updated from ‘`<old value>`’ to ‘`<new value>`’
 * Description updated from ‘`<old value>`’ to ‘`<new value>`’
 * Change Type updated from ‘`<old value>`’ to ‘`<new value>`’
@@ -347,4 +347,4 @@ History is logged at BO level screens, only when the DCRs are published successf
 
 The following updates are captured in the history log for:
 * DCRxxx - `<DCR name>`
-* Table: <Table name> Column: <column name> changed from ‘`<x>`’ to '`<y>`’
+* Table: `<Table name>` Column: `<column name>` changed from ‘`<x>`’ to '`<y>`’
