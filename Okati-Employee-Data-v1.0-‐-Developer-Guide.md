@@ -78,3 +78,112 @@ If an error occurs during processing, the service returns an errorCode and a mes
 | 500       | Internal Server Error| An error occurred when the API server was processing your request. Wait a bit and retry the request. If the problem persists, contact API Support as listed in API Directory.|
 
 ***
+# Workflows
+
+The use cases outlined in the sections below describe how you might incorporate each method of this API into your Okati Drive business processes.
+## Getting Okati Employee Data Records by EmployeeId
+`GET /employees` searches and retrieves one or more Okati employee data records based on the path parameters, employeeId.
+### The Employee Data_ EmployeeId Request
+When you call `GET /employees`, supply a request payload with all the required attributes needed to retrieve Okati employee data plus any information you can add to populate the optional input attributes.
+The example below shows the writeable input parameters plus the headers needed to make the request.
+### URL Parameters
+| URL Parameter| Type| Description|
+|--------|---------|---------------|
+| {employeeId}| path| **REQUIRED**- Id of the Okati employee.|
+
+### Example Call to employees/{employeeId} Request
+`// GET /employees/{employeeId} – request example`:\
+`curl -X GET " https://api.fortellis.io/Okati/private/Okati/v1/employees/{employeeId}"\`\
+  `-H 'Authorization: Bearer <token>' \`\
+  `-H 'Subscription-Id: <subscriptionId>' \`\
+  `-H 'Request-Id: <requestId>'\`\
+  `-H 'Accept: application/json' `
+### The employees/{employeeId} Response
+When successful, `GET /employees` return the required responses from the path parameters along with other information. You should see your response body in the lower pane.
+### Example Response from employees/{employeeId}
+`// GET /employees/{employeeId} – response example`
+
+`{`
+  `"employeeId": "c47989bd-1a9e-486b-9137-aab901d43cb2",`\
+  `"firstName": "Test",`\
+  `"lastName": "Employee",`\
+  `"isActive": true,`\
+  `"isOff": false,`\
+  `"idpIdentifier": "test.employee@ssoProvider.com",`\
+  `"fromAddresses": [`\
+    `{`\
+      `"isDefault": true,`\
+      `"address": "test.employee@example.com",`\
+      `"displayName": "TestEmployee"`\
+    `}` `]}`
+
+## Getting Okati Employee Data Records by by-idp-identifier
+`POST /employees/by-idp-identifier` searches and retrieves one or more Okati employee data records based on the by-idp-identifier.
+### The Employee Data_ by-idp-identifier Request
+When you call POST /employees/by-idp-identifier, supply a request payload with all the required attributes needed to retrieve Okati employee data plus any information you can add to populate the optional input attributes.
+The example below shows the writeable input parameters plus the headers needed to make the request.
+### Example Call to employees/by-idp-identifier Request
+`// POST /employees/by-idp-identifier – request example:\`
+`curl -X POST " https://api.fortellis.io/Okati/private/Okati/v1/employees/by-idp-identifier"\`\
+  `-H 'Authorization: Bearer <token>' \`\
+  `-H 'Subscription-Id: <subscriptionId>' \`\
+  `-H 'Request-Id: <requestId>'\`\
+  `-H 'Content-Type: application/json' \`\
+  `-d '{"idpIdentifier": "test.employee@ssoProvider.com"}'`
+### The Post employees/by-idp-identifier Response
+When successful, `POST /employees/by-idp-identifier` returns the required responses along with other information. You should see your response body in the lower pane.
+### Example Response from employees/by-idp-identifier
+`// employees/by-idp-identifier – response example:`\
+`{`\
+  `"employeeId": "c47989bd-1a9e-486b-9137-aab901d43cb2",`\
+  `"firstName": "Test",`\
+  `"lastName": "Employee",`\
+  `"isActive": true,`\
+  `"isOff": false,`\
+  `"idpIdentifier": "test.employee@ssoProvider.com",`\
+  `"fromAddresses": [`\
+    `{`\
+      `"isDefault": true,`\
+      `"address": "test.employee@example.com",`\
+      `"displayName": "TestEmployee"`\
+    `}]}`
+# Payload Details
+Okati Employee Data uses the attributes described below in its request and response payloads.
+**ATTRIBUTE VALUES**
+All payloads in this API are formatted in [JSON](https://www.json.org/). While not shown directly in the JSON examples, this API expects and returns specific data types in its attribute values.
+In attribute tables, Type lists the data type assigned to an attribute, coded as follows:
+* str – A string value.
+* int – An integer value.
+* f.n – A float value with n number of digits.
+* enum – A string value that uses a declared set of named constant values.
+* bool – A Boolean flag with a value of true, false, or null.
+* date – An ISO 8601 encoded date/time value. Example formats:
+  * YYYY-MM-DD
+  * YYYY-MM-DDThh:mm:ss-hh:ss
+  * YYYY-MM-DDThh:mm:ss-hh:ssz
+* time – an ISO 8601 encoded time value, for example: hh:mm:ss-hh.
+* array – A list of elements.
+* obj – An object type.
+* uuid || guid – A 36-character universally unique identifier or globally unique identifier containing numbers, letters, and dashes.
+> Tip: All attributes are optional unless identified as being REQUIRED.
+## Okati Get Employee Data Attributes
+| Attribute| Type| Description|
+|--------|---------|---------------|
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+| | | |
+
+
+
+
+  
+
+
+
+
+
+
