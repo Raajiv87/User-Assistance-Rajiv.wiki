@@ -3,10 +3,10 @@ The Okati Employee data API is used by vendor partners who need to read Okati em
 
 ## Working With This Guide
 This guide provides an overview of the methods in the API plus examples showing how to use them. The guide is divided into the following sections:
-* Working with this API – A technical overview of the API and its features
-* API Reference – Summary of the API methods and how to call them
-* Workflows – Examples showing API method usage
-* Payload Details – Descriptions of the payloads used by the API
+* **Working with this API** – A technical overview of the API and its features
+* **API Reference** – Summary of the API methods and how to call them
+* **Workflows** – Examples showing API method usage
+* **Payload Details** – Descriptions of the payloads used by the API
 ## Technical Overview
 This API searches for and retrieves Okati employee data by employee ID or by SSO/IDP identifier.
 ## Use Cases
@@ -16,11 +16,10 @@ This API supports the following use case that you can add to your business workf
 ## Using the API
 This is a RESTful API where you structure requests to the service with the following components:
 * **Method** – The signature of an API method is comprised of an HTTP method (or verb) plus a URL pointing to the resource targeted by the request.
-* **HTTP headers** – All methods require the headers described in the API Reference.
+* **HTTP headers** – All methods require the headers described in the [API Reference](https://github.com/Raajiv87/User-Assistance-Rajiv/wiki/Okati-Employee-Data-v1.0-%E2%80%90-Developer-Guide/_edit#api-reference).
 * **Request body** – Where required, format a method’s request body in JSON.
 
-A method in the API is comprised of an HTTP method (such as GET) plus a URL that points to the resource being acted upon. The signature of a method is roughly outlined below:
-
+A method in the API is comprised of an HTTP method (such as GET) plus a URL that points to the resource being acted upon. The signature of a method is roughly outlined below:\
 `Method Signature = HTTP Method + URL of resource`\
  `{httpMethod} https://{serviceHost}/{servicePath}/{endpointPath}`
 
@@ -66,7 +65,7 @@ In addition to the standard set of HTTP headers used to make a REST API request,
 ## Authorizing Requests
 This API requires you to pass a Fortellis OAuth access token in the Authorization header of each request made to the service. Use the Client Credentials Flow to generate a Bearer token using the credentials assigned to your Fortellis app. For more, see Authorization on Fortellis.
 ## Troubleshooting
-Fortellis APIs issue required HTTP status and error codes as outlined in RFC 7231.
+Fortellis APIs issue required HTTP status and error codes as outlined in [RFC 7231](https://tools.ietf.org/html/rfc7231#section-6).
 If an error occurs during processing, the service returns an errorCode and a message associated with the error. Use the following tips to help troubleshoot errors.
 ## HTTP Status Codes Returned
 | Code| Message| Description|
@@ -92,7 +91,7 @@ The example below shows the writeable input parameters plus the headers needed t
 | {employeeId}| path| **REQUIRED**- Id of the Okati employee.|
 
 ### Example Call to employees/{employeeId} Request
-`// GET /employees/{employeeId} – request example`:\
+`// GET /employees/{employeeId} – request example:`\
 `curl -X GET " https://api.fortellis.io/Okati/private/Okati/v1/employees/{employeeId}"\`\
   `-H 'Authorization: Bearer <token>' \`\
   `-H 'Subscription-Id: <subscriptionId>' \`\
@@ -123,7 +122,7 @@ When successful, `GET /employees` return the required responses from the path pa
 When you call POST /employees/by-idp-identifier, supply a request payload with all the required attributes needed to retrieve Okati employee data plus any information you can add to populate the optional input attributes.
 The example below shows the writeable input parameters plus the headers needed to make the request.
 ### Example Call to employees/by-idp-identifier Request
-`// POST /employees/by-idp-identifier – request example:\`
+`// POST /employees/by-idp-identifier – request example:`\
 `curl -X POST " https://api.fortellis.io/Okati/private/Okati/v1/employees/by-idp-identifier"\`\
   `-H 'Authorization: Bearer <token>' \`\
   `-H 'Subscription-Id: <subscriptionId>' \`\
@@ -134,7 +133,7 @@ The example below shows the writeable input parameters plus the headers needed t
 When successful, `POST /employees/by-idp-identifier` returns the required responses along with other information. You should see your response body in the lower pane.
 ### Example Response from employees/by-idp-identifier
 `// employees/by-idp-identifier – response example:`\
-`{`\
+`{`
   `"employeeId": "c47989bd-1a9e-486b-9137-aab901d43cb2",`\
   `"firstName": "Test",`\
   `"lastName": "Employee",`\
@@ -197,7 +196,7 @@ In attribute tables, Type lists the data type assigned to an attribute, coded as
 # Revision History
 
 | Document Version| Revision Date| Author| Comment|
-|--------|---------|---------------|
+|--------|---------|---------------|-------|
 |R01 |TBD |R. Chowdhary |Initial Issuance v1 |
 
   
