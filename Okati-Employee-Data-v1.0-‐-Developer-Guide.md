@@ -175,13 +175,30 @@ In attribute tables, Type lists the data type assigned to an attribute, coded as
 |isActive |bool |True/false whether the employee is active within the company. |
 |isOff |bool |True/false whether this employee is currently working or not working (e.g., on leave or temporarily unavailable). |
 |idpIdentifier |str |The identifier used for authentication via an Identity Provider (IDP) or Single Sign-On (SSO) system. |
-| | | |
-| | | |
-| | | |
-| | | || | | |
+|fromAddresses |array |An email address associated with the employee for sending email. |
+|isDefault |bool |Flag to indicate if the employee email address is the default email sending from address. |
+|address |str |The actual email address used for sending. |
+|displayName |str |The name displays to recipients in their inbox when they receive an email from this address. |
+## Okati Post Employee Data Attributes
+| Attribute| Type| Description|
+|--------|---------|---------------|
+|data|obj|**REQUIRED** - Object that describes a Okati Employee. |
+|employeeId|str |A unique identifier associated to the employee. |
+|firstName|str |First name of the employee. |
+|lastName|str |Last name of the employee. |
+|isActive |bool |True/false whether the employee is active within the company. |
+|isOff |bool |True/false whether this employee is currently working or not working (e.g., on leave or temporarily unavailable). |
+|idpIdentifier |str |The identifier used for authentication via an Identity Provider (IDP) or Single Sign-On (SSO) system. |
+|fromAddresses |array |An email address associated with the employee for sending email. |
+|isDefault |bool |Flag to indicate if the employee email address is the default email sending from address. |
+|address |str |The actual email address used for sending. |
+|displayName |str |The name displays to recipients in their inbox when they receive an email from this address. |
 
+# Revision History
 
-
+| Document Version| Revision Date| Author| Comment|
+|--------|---------|---------------|
+|R01 |TBD |R. Chowdhary |Initial Issuance v1 |
 
   
 
