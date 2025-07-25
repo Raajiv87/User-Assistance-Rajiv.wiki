@@ -169,13 +169,16 @@ In attribute tables, Type lists the data type assigned to an attribute, coded as
 ## Okati Get Employee Data Attributes
 | Attribute| Type| Description|
 |--------|---------|---------------|
+|employeeId |str|A unique identifier associated to the employee. |
+|firstName |str |First name of the employee. |
+|lastName |str |Last name of the employee. |
+|isActive |bool |True/false whether the employee is active within the company. |
+|isOff |bool |True/false whether this employee is currently working or not working (e.g., on leave or temporarily unavailable). |
+|idpIdentifier |str |The identifier used for authentication via an Identity Provider (IDP) or Single Sign-On (SSO) system. |
 | | | |
 | | | |
 | | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| | | || | | |
 
 
 
